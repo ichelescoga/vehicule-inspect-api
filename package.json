@@ -32,6 +32,7 @@
     "request": "^2.88.2",
     "sequelize": "^6.23.0",
     "sequelize-auto": "^0.8.8",
+    "ssh2": "^2.0.0",
     "tedious": "^14.3.0",
     "util": "^0.12.4",
     "uuid": "^9.0.1"

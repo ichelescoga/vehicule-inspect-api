@@ -254,4 +254,10 @@ router.post('/approveQA/:orderId', upload.single('file'), qaController.approveQA
 router.post('/rejectQA/:orderId', upload.single('file'), qaController.rejectQA)
 router.post('/generateQAPdf/:orderId', qaController.generateQAPdf)
 
+// ISC — Consulta de documentos (facturas, cotizaciones)
+const iscController = require('../controller/isc.controller')
+router.get('/isc/search/:number', iscController.searchDocumentByNumber)
+router.get('/isc/document/:type/:number', iscController.getDocumentDetail)
+router.get('/isc/pdf/:type/:number', iscController.getDocumentPdf)
+
 module.exports = router
