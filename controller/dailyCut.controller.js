@@ -39,8 +39,16 @@ exports.getDailyCutData = async (req, res) => {
         }
 
         const cutDate = cutToken.cut_date
-        const companyId = cutToken.company_id
+        const queryCompanyId = req.query.company_id !== undefined ? parseInt(req.query.company_id) : null
+        const companyId = queryCompanyId !== null ? (queryCompanyId === 0 ? null : queryCompanyId) : cutToken.company_id
         const now = new Date()
+
+        // Lista de empresas para el selector del frontend
+        const companies = await models.Company.findAll({
+            where: { status: 1 },
+            attributes: ['id', 'name'],
+            order: [['name', 'ASC']]
+        })
 
         const whereClause = { status: { [Op.gt]: 0 } }
         if (companyId) whereClause.company_id = companyId
@@ -175,6 +183,8 @@ exports.getDailyCutData = async (req, res) => {
             payload: {
                 cut_date: cutDate,
                 health,
+                companies: companies.map(c => ({ id: c.id, name: c.name })),
+                selected_company_id: companyId,
                 summary: {
                     recibidos: recibidos.length,
                     en_proceso: enProceso.length,

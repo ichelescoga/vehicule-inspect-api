@@ -150,6 +150,7 @@ function generateTermsPdf({ order, signatureBuffer }) {
         doc.fillColor('#000000')
 
         const terms = [
+            ['VEHÍCULOS QUE NO ENCIENDEN', 'Cuando se reciba un vehículo que no encienda o que no pueda ponerse en funcionamiento al momento de su ingreso, Korea Autos / HE Global Imports, S.A. no será responsable por fallas, daños o desperfectos adicionales que sean detectados posteriormente, una vez que el vehículo logre encenderse. En estos casos, la recepción se realizará con base en las condiciones visibles del vehículo y en la información proporcionada por el propietario o su representante.'],
             ['I. IDENTIFICACIÓN DE LAS PARTES', 'Entre Korea Autos, en adelante "EL TALLER", y el propietario o responsable del vehículo, en adelante "EL CLIENTE", se celebra el presente acuerdo de prestación de servicios automotrices.'],
             ['II. OBJETO', 'Regular la recepción, diagnóstico, reparación, custodia y entrega de vehículos ingresados a las instalaciones de EL TALLER.'],
             ['III. RECEPCIÓN DEL VEHÍCULO', 'EL CLIENTE declara que el vehículo ha sido entregado voluntariamente y que su estado ha sido documentado mediante orden de trabajo, checklist y registro fotográfico.'],

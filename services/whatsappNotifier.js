@@ -4,8 +4,8 @@
  * Non-blocking: errores de notificacion no afectan el flujo principal.
  */
 
-const PHONE_NUMBER_ID = "1213421528514747";
-const WA_TOKEN = "EAASz9Hxaxf0BRsIsi80aKLaddrlx0GtOk0lr5RwdPOmYQvWWy94Lbg6FoDLWRhKponEQNyb3e2Gh0DXdhZAXnZAMdAX3Khm2ZCEY5u8YyZAEYjQaKVhNb1EoTfbzaRfJ5sIx8xyuVqsAWiNzqJn5TSEFzvljxUygypQZCFZBur1wb9bOhmrJAdxNSZC0ZC9YJAZDZD";
+const PHONE_NUMBER_ID = "1514595341727756";
+const WA_TOKEN = "EAASz9Hxaxf0BTGftCOu4eQ8k3WqNKS1ZCI6dWPolp22DnT3srlMZCMjUAvk1Gn34PYrlqDKDMlmV68vOZABeWcFrWClOqPVGY6O6pNoWYWzlQWxnYeUXRh58ZARvJ01vBZAL1yUkkROVU2EPmEixyHugUiOCPsYp1yooYXI9ZCsZAAbMQOZA9hU6gflaIJ1gZCwZDZD";
 const API_URL = `https://graph.facebook.com/v25.0/${PHONE_NUMBER_ID}/messages`;
 
 const RECIPIENTS = [
