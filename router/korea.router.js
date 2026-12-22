@@ -259,5 +259,6 @@ const iscController = require('../controller/isc.controller')
 router.get('/isc/search/:number', iscController.searchDocumentByNumber)
 router.get('/isc/document/:type/:number', iscController.getDocumentDetail)
 router.get('/isc/pdf/:type/:number', iscController.getDocumentPdf)
+router.post('/isc/import/:orderId', iscController.importToOrder)
 
 module.exports = router
