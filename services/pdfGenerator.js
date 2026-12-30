@@ -266,6 +266,13 @@ function generateReceptionUnifiedPdf({ order, comment, signatureBuffer }) {
         y = doc.y + 14
         doc.fillColor('#000000')
 
+        // ─── SECCIÓN 1.5: OBSERVACIONES ASESOR ───
+        if (comment.advisor_observations) {
+            y = checkNewPage(doc, y, 80)
+            y = drawSectionHeader(doc, MARGIN, y, 'OBSERVACIONES ASESOR DE TALLER GENERAL KOREA AUTOS', '▸', '#1565C0')
+            y = drawFieldBox(doc, MARGIN, y, null, comment.advisor_observations, 50)
+        }
+
         // ─── SECCIÓN 2: TÉRMINOS ───
         y = checkNewPage(doc, y, 80)
         y = drawSectionHeader(doc, MARGIN, y, 'TÉRMINOS Y CONDICIONES', '▸', SECTION_COLORS.terms)

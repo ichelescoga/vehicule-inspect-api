@@ -209,6 +209,7 @@ exports.createOrderComment = async (req, res, next) => {
             dashboard_light: req.body.dashboard_light ? 1 : 0,
             dashboard_light_which: req.body.dashboard_light_which,
             urgency_level: req.body.urgency_level || 'BAJO',
+            advisor_observations: req.body.advisor_observations || null,
             create_date: new Date()
         })
         res.json({ success: true, payload: record })
@@ -246,6 +247,7 @@ exports.updateOrderComment = async (req, res, next) => {
             dashboard_light: req.body.dashboard_light ? 1 : 0,
             dashboard_light_which: req.body.dashboard_light_which,
             urgency_level: req.body.urgency_level || 'BAJO',
+            advisor_observations: req.body.advisor_observations || null,
         }, { where: { id: req.params.id } })
         res.json({ success: true, payload: result })
     } catch (error) {
